@@ -126,7 +126,7 @@ const Home = () => {
       <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr_320px] gap-6">
 
         {/* Left Column: Templates */}
-        <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-4 flex flex-col gap-4 max-h-[500px] lg:max-h-[calc(100vh-200px)] overflow-y-auto">
+        <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-4 flex flex-col gap-4 max-h-[500px] lg:min-h-[600px] lg:max-h-[calc(100vh-200px)] overflow-y-auto">
           <h2 className="text-lg font-semibold text-gray-900 dark:text-gray-100 sticky top-0 bg-white dark:bg-gray-800 z-10 pb-2">1. Choose Template</h2>
           <ImageUpload onUpload={setImage} />
           <div className="h-px bg-gray-200 dark:bg-gray-700"></div>
@@ -143,7 +143,7 @@ const Home = () => {
         </div>
 
         {/* Right Column: Controls */}
-        <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 max-h-[500px] lg:max-h-[calc(100vh-200px)] overflow-y-auto">
+        <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 max-h-[500px] lg:min-h-[600px] lg:max-h-[calc(100vh-200px)] overflow-y-auto">
           <h2 className="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-4 sticky top-0 bg-white dark:bg-gray-800 z-10 pb-2">2. Customize & Save</h2>
           <TextControls
             texts={texts}
